@@ -30,8 +30,8 @@ localtranslate/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB>/localtranslate.git
-cd localtranslate
+git clone git@github.com:iasonpap/localTranslate.git
+cd localTranslate
 ```
 
 ### 2. Initialize submodules

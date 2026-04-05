@@ -1,0 +1,14 @@
+# Windows shortcuts
+*.lnk
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Translation models and package index (downloaded at runtime)
+models/
+argospm-index/
+
+# Virtual environments
+.env
+venv/

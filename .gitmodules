@@ -1,0 +1,6 @@
+[submodule "lib/LibreTranslate"]
+	path = lib/LibreTranslate
+	url = https://github.com/LibreTranslate/LibreTranslate.git
+[submodule "lib/argos-translate"]
+	path = lib/argos-translate
+	url = https://github.com/argosopentech/argos-translate.git

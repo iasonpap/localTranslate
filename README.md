@@ -38,6 +38,12 @@ If you want your own copy on GitHub:
 ### 2. Clone the repository
 
 ```bash
+git clone git@github.com:iasonpap/localTranslate.git
+cd localTranslate
+```
+or if you forked the repo
+
+```bash
 git clone git@github.com:<YOUR_GITHUB>/localTranslate.git
 cd localTranslate
 ```

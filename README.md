@@ -27,20 +27,28 @@ localtranslate/
 
 ## Setup
 
-### 1. Clone the repository
+### 1. (Optional) Fork the repository
+
+If you want your own copy on GitHub:
+
+1. Go to: https://github.com/iasonpap/localTranslate
+2. Click **Fork** (top-right)
+3. Replace the URL below with your own fork: `git@github.com:<YOUR_GITHUB>/localTranslate.git`
+
+### 2. Clone the repository
 
 ```bash
-git clone git@github.com:iasonpap/localTranslate.git
+git clone git@github.com:<YOUR_GITHUB>/localTranslate.git
 cd localTranslate
 ```
 
-### 2. Initialize submodules
+### 3. Initialize submodules
 
 ```bash
 git submodule update --init --recursive
 ```
 
-### 3. Create the conda environment
+### 4. Create the conda environment
 
 ```bash
 conda env create -f environment.yml
@@ -49,7 +57,7 @@ conda activate localtranslate
 
 *(Alternatively, install packages directly with pip: `pip install argostranslate LibreTranslate`)*
 
-### 4. Download language models
+### 5. Download language models
 
 ```bash
 argospm update
